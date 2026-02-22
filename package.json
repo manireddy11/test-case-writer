@@ -2,3 +2,4 @@
   "name": "test-case-writer",
   "version": "1.0.0",
   "type": "module",
+  "description": "Writes unit and integration tests from source code analysis...",
