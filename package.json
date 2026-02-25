@@ -3,3 +3,5 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Writes unit and integration tests from source code analysis...",
+  "main": "src/cli.js",
+  "scripts": {
