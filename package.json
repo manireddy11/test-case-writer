@@ -5,3 +5,5 @@
   "description": "Writes unit and integration tests from source code analysis...",
   "main": "src/cli.js",
   "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
