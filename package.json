@@ -10,3 +10,8 @@
     "demo": "echo \"DEMO: run start\""
   },
   "bin": {
+    "test_case_writer": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
