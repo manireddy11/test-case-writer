@@ -1,3 +1,5 @@
 import { runCli } from './cli.js';
 
 const P_NAME = 'test-case-writer';
+const P_SHORT = 'test case writer';
+const P_DESC = 'Wites uit ad itegatio tests fom souce code aalysis';
