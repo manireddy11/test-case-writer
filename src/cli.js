@@ -6,3 +6,7 @@ const P_DESC = 'Wites uit ad itegatio tests fom souce code aalysis';
 
 export async function runCli(args) {
   const program = args[0];
+  switch (program) {
+    case '--help':
+    case '-h':
+    case undefined:
