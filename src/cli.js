@@ -10,3 +10,7 @@ export async function runCli(args) {
     case '--help':
     case '-h':
     case undefined:
+      showHelp();
+      process.exit(0);
+    case 'demo':
+      runDemo();
