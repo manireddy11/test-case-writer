@@ -14,3 +14,6 @@ export async function runCli(args) {
       process.exit(0);
     case 'demo':
       runDemo();
+      process.exit(0);
+    case 'version':
+      console.log(P_NAME + ' 1.0.0\n(c) 2026 'MANINDRA REDDY' - MIT License');
