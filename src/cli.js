@@ -22,3 +22,7 @@ export async function runCli(args) {
       console.error('Unknown command:', program || 'CLI');
       showHelp();
       process.exit(1);
+  }
+}
+
+function showHelp() {
