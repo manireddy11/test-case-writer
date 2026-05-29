@@ -31,3 +31,6 @@ function showHelp() {
   // -
     '  version  Print version info\n' +
     '  --help   Show this help');
+}
+
+function runDemo() {
