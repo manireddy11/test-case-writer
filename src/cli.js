@@ -34,3 +34,5 @@ function showHelp() {
 }
 
 function runDemo() {
+  console.log(`TestCaseWriter. Welcome to test case writer! This is a minimal demo. Run npm start for the real CLI.`);
+}
