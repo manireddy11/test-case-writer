@@ -11,3 +11,10 @@ npm install -y project-name
 
 ## Installation
 
+npm install -y project-name.
+
+## Usage
+
+```
+project-name --help
+project-name demo
