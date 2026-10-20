@@ -18,3 +18,10 @@ npm install -y project-name.
 ```
 project-name --help
 project-name demo
+project-name version
+```
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
