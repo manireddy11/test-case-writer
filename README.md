@@ -25,3 +25,5 @@ project-name version
 
 | Command | Description |
 |---------|-------------|
+| demo | Show a demo message |
+| version | Print version and license |
