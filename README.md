@@ -27,3 +27,8 @@ project-name version
 |---------|-------------|
 | demo | Show a demo message |
 | version | Print version and license |
+
+  // -
+## License
+
+MIT License - Copyright (c) 2026 manireddy11
